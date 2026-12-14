@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Echo Mine — turn-based tactics</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23121c27'/%3E%3Cpath d='M8 3l4 5-4 5-4-5z' fill='%23f0a63c'/%3E%3C/svg%3E">
+<style>
+  html, body {
+    margin: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #0b1016;
+    color: #e8eef6;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  }
+  #game {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: 100vw;
+    height: 100vh;
+    max-width: 100vw;
+    max-height: 100vh;
+    aspect-ratio: 16 / 9;
+    display: block;
+    touch-action: none;
+    cursor: crosshair;
+  }
+  /* Read aloud by a screen reader, never drawn: the current objective and whose turn it is. */
+  #status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Echo Mine: a turn-based tactics fight on a grid. Select a unit, move within its blue range, fire into its red range, and clear the hostiles from shaft 7."></canvas>
+<p id="status" role="status" aria-live="polite">Echo Mine. Destroy all hostiles, or reach the exit tile.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
