@@ -470,7 +470,7 @@ export function drawTurnOrderStrip(ctx, state) {
     ctx.stroke();
     ctx.restore();
     drawText(ctx, unit.name.slice(0, 8), x + 33, y + 22, {
-      font: `bold 10px ${TEXT_FONT}`,
+      font: `bold 10.5px ${TEXT_FONT}`,
       color: isNow ? PALETTE.ink : PALETTE.inkDim,
     });
     drawText(ctx, `SPD ${unit.speed}`, x + 33, y + 35, {
